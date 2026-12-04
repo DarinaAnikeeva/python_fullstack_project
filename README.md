@@ -58,7 +58,7 @@ py_project/
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/DarinaAnikeeva/python_fullstack_project
    cd py_project
    ```
 
